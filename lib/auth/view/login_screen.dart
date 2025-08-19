@@ -2,7 +2,6 @@ import 'package:e_commerce_session/auth/view/signup_screen.dart';
 import 'package:e_commerce_session/auth/widgets/auth_text_field.dart';
 import 'package:e_commerce_session/home/view/home_screen.dart';
 import 'package:flutter/material.dart';
-import 'package:e_commerce_session/auth/widgets/auth_text_field.dart';
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
 
